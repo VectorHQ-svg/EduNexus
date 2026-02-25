@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Become a Tutor – EduNexus</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo"><img src="images/logo.png" alt="EduNexus Logo"></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="find-tutor.html">Find a Tutor</a></li>
+            <li><a href="become-tutor.html">Become a Tutor</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="become-tutor">
+    <h1>Become a Tutor</h1>
+    <p>Apply to start helping students and earning points!</p>
+
+    <form id="tutorForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Subjects (Math, Science, etc.)" required>
+        <select required>
+            <option value="">Select Skill Level</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+        </select>
+        <textarea placeholder="Short Bio / Experience" required></textarea>
+        <button class="btn primary-btn" type="submit">Submit Application</button>
+    </form>
+</section>
+
+<script src="auth.js"></script>
+<script src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find a Tutor – EduNexus</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo"><img src="images/logo.png" alt="EduNexus Logo"></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="find-tutor.html">Find a Tutor</a></li>
+            <li><a href="become-tutor.html">Become a Tutor</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="find-tutor">
+    <h1>Find Your Tutor</h1>
+    
+    <!-- Search & Filters -->
+    <div class="search-filters">
+        <input type="text" placeholder="Search by subject or name" id="searchInput">
+        <select id="levelFilter">
+            <option value="">All Levels</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+        </select>
+        <button class="btn primary-btn">Search</button>
+    </div>
+
+    <!-- Tutor Cards -->
+    <div class="tutor-cards">
+        <div class="tutor-card">
+            <img src="images/tutor1.jpg" alt="Tutor 1">
+            <h3>Alex M.</h3>
+            <p>Math | Intermediate</p>
+            <p>Rating: ⭐⭐⭐⭐☆</p>
+            <button class="btn secondary-btn">Book Session</button>
+        </div>
+        <div class="tutor-card">
+            <img src="images/tutor2.jpg" alt="Tutor 2">
+            <h3>Priya S.</h3>
+            <p>Science | Advanced</p>
+            <p>Rating: ⭐⭐⭐⭐⭐</p>
+            <button class="btn secondary-btn">Book Session</button>
+        </div>
+    </div>
+</section>
+
+<script src="search.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
